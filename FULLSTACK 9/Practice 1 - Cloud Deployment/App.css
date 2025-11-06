@@ -1,0 +1,18 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 10%;
+}
+
+.App-header {
+  background-color: #282c34;
+  color: white;
+  padding: 40px;
+  border-radius: 12px;
+  width: 60%;
+  margin: auto;
+}
+
+h1 {
+  color: #61dafb;
+}
